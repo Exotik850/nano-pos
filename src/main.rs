@@ -94,41 +94,52 @@ enum Route {
         #[route("/signup")]
         Signup {},
     #[layout(AuthGaurd)]
-        #[route("/products")]
+    #[nest("/products")]
+        #[route("/")]
         IndexProducts {},
-        #[route("/products/new")]
+        #[route("/new")]
         NewProduct {},
-        #[route("/products/:id/edit")]
+        #[route("/:id/edit")]
         EditProduct { id: i32 },
-        #[route("/contacts")]
+    #[end_nest]
+    #[nest("/contacts")]
+        #[route("/")]
         IndexContacts {},
-        #[route("/contacts/new")]
+        #[route("/new")]
         NewContact {},
-        #[route("/contacts/:id/edit")]
+        #[route("/:id/edit")]
         EditContact { id: i32 },
-        #[route("/invoices")]
+    #[end_nest]
+    #[nest("/invoices")]
+        #[route("/")]
         IndexInvoices {},
-        #[route("/invoices/new")]
+        #[route("/new")]
         NewInvoice {},
-        #[route("/invoices/:id/edit")]
+        #[route("/:id/edit")]
         EditInvoice { id: i32 },
-        #[route("/estimates")]
+    #[end_nest]
+    #[nest("/estimates")]
+        #[route("/")]
         IndexEstimates {},
-        #[route("/estimates/new")]
+        #[route("/new")]
         NewEstimate {},
-        #[route("/estimates/:id/edit")]
+        #[route("/:id/edit")]
         EditEstimate { id: i32 },
-        #[route("/credits")]
+    #[end_nest]
+    #[nest("/credits")]
+        #[route("/")]
         IndexCredits {},
-        #[route("/credits/new")]
+        #[route("/new")]
         NewCredit {},
-        #[route("/credits/:id/edit")]
+        #[route("/:id/edit")]
         EditCredit { id: i32 },
-        #[route("/sales-receipts")]
+    #[end_nest]
+    #[nest("/sales-receipts")]
+        #[route("/")]
         IndexSalesReceipts {},
-        #[route("/sales-receipts/new")]
+        #[route("/new")]
         NewSalesReceipt {},
-        #[route("/sales-receipts/:id/edit")]
+        #[route("/:id/edit")]
         EditSalesReceipt { id: i32 },
 }
 
