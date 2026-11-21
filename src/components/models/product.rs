@@ -1,11 +1,9 @@
 use dioxus::prelude::*;
 
 use crate::{
-    components::{input::FormInput, textarea::FormTextarea},
+    components::{input::FormInput, textarea::FormTextarea, Button},
     models::{Product, ProductForm},
 };
-
-use super::Button;
 
 #[component]
 pub fn ProductFormView(

@@ -8,17 +8,9 @@ pub use auth::{AuthContext, AuthGaurd, AuthProvider};
 mod auth_form;
 pub use auth_form::AuthForm;
 
-mod product;
-pub use product::ProductFormView;
-
 mod product_lines;
 pub use product_lines::{ProductLineDraft, ProductLineEditor};
 
-mod document;
-pub use document::DocumentForm;
-
-mod contact;
-pub use contact::ContactFormView;
 
 mod page;
 pub use page::{EmptyState, NotFoundState, PageError, PageHeader, PageShell};
@@ -29,14 +21,6 @@ pub use crud::{EditPage, FormPage, IndexPage, TableActions, submit_form};
 mod format;
 pub use format::{customer_name, datetime_input, format_date, format_price};
 
-mod credit;
-pub use credit::CreditFormView;
-
-mod invoice;
-pub use invoice::InvoiceFormView;
-
-mod estimate;
-pub use estimate::EstimateFormView;
 
 mod table;
 pub use table::{Table, TableBody, TableCell, TableHead, TableHeaderCell, TableRow};
@@ -49,6 +33,5 @@ pub mod textarea;
 mod searchbar;
 pub use searchbar::SearchBar;
 pub mod select;
-
-mod sales_receipt;
-pub use sales_receipt::SalesReceiptFormView;
+mod models;
+pub use models::*;
